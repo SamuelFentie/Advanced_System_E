@@ -1,0 +1,6 @@
+z3-solver
+requests
+rich 
+openai
+pytest
+pytest-mock

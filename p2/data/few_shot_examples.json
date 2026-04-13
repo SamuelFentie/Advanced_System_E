@@ -1,0 +1,12 @@
+[
+  {
+    "function": "int abs_val(int x) { if (x < 0) return -x; else return x; }",
+    "claim": "this function never returns a negative value",
+    "assertion": "assert(result >= 0);"
+  },
+  {
+    "function": "uint32_t add(uint32_t a, uint32_t b) { return a + b; }",
+    "claim": "the result is always greater than or equal to both inputs",
+    "assertion": "assert(result >= a && result >= b);"
+  }
+]
